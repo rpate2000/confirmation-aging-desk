@@ -1,0 +1,22 @@
+{
+  "trades": 300000,
+  "facts": 6000000,
+  "states": {
+    "Awaiting reply": 3161549,
+    "Terms mismatch": 1268139,
+    "Confirmed": 647740,
+    "Not booked": 742575,
+    "Amendment reset": 179997
+  },
+  "age_checksum": 30382533,
+  "transitions": {
+    "Not booked \u2192 Awaiting reply": 300000,
+    "Awaiting reply \u2192 Terms mismatch": 95748,
+    "Terms mismatch \u2192 Confirmed": 70255,
+    "Awaiting reply \u2192 Confirmed": 110491,
+    "Awaiting reply \u2192 Amendment reset": 44253,
+    "Amendment reset \u2192 Terms mismatch": 56585,
+    "Terms mismatch \u2192 Amendment reset": 15746,
+    "Amendment reset \u2192 Confirmed": 3414
+  }
+}
